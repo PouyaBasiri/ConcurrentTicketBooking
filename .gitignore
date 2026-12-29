@@ -1,0 +1,8 @@
+@"
+.vs/
+**/bin/
+**/obj/
+.vscode/
+*.user
+*.suo
+"@ | Out-File -Encoding utf8 .gitignore
